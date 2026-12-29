@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+backend/storage/ledger.db*
+backend/storage/proofs/*
+!backend/storage/proofs/.gitkeep
+
+# Flutter / Dart
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/build/
+frontend/android/build/
+frontend/android/.gradle/
+frontend/.packages
+frontend/.pub-cache/
+frontend/.pub/
+*.iml
+.idea/
+.vscode/
+release-apk/
+
+# Workspace scratch
+.superpowers/
+
+# Secrets & signing
+.env
+.env.*
+*.keystore
+*.jks
